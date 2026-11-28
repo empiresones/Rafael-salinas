@@ -1,223 +1,52 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es" data-theme="day">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio profesional de Rafael Salinas — Creador, productor y desarrollador freelance">
-    <meta name="author" content="Rafael Salinas">
-
-    <title>Rafael Salinas | Portafolio</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
-
-    <!-- AOS - Animate On Scroll -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-
-    <!-- Estilos propios -->
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portafolio y cuaderno digital de Rafael Salinas. Desarrollo de software, diseño de interfaces, inteligencia artificial aplicada y experimentación.">
+<meta name="theme-color" content="#f7f3e9"><title>Rafael Salinas — Cuaderno digital</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,750&family=IBM+Plex+Mono:wght@400;500&family=Kalam:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"><script src="js/main.js" defer></script>
 </head>
 <body>
-
-<header id="header">
-        <nav class="nav">
-            <a href="#hero" class="nav__logo">Rafael Salinas</a>
-
-            <ul class="nav__menu" id="navMenu">
-                <li><a href="#sobre-mi" class="nav__link">Sobre mí</a></li>
-                <li><a href="#desarrollo" class="nav__link">Desarrollo</a></li>
-                <li><a href="#ia" class="nav__link">IA</a></li>
-                <li><a href="#contenido" class="nav__link">Contenido</a></li>
-                <li><a href="#contacto" class="nav__link">Contacto</a></li>
-            </ul>
-
-            <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
-    </header>
-
-    <!-- Contenido principal -->
-    <main>
-
-        <!-- Hero + CTA de contacto -->
-        <section id="hero">
-            <div class="hero__container">
-                <div class="hero__image" data-aos="fade-right">
-                    <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=600&q=80" alt="Producción visual y creación de contenido">
-                </div>
-                <div class="hero__content" data-aos="fade-left">
-                    <p class="hero__greeting">Hola, soy</p>
-                    <h1 class="hero__title">Rafael Salinas</h1>
-                    <p class="hero__subtitle">Ingeniero en Nanotecnología · Desarrollador · Creador de contenido</p>
-                    <p class="hero__description">Combino pensamiento técnico con creatividad para construir soluciones digitales, contenido con propósito y experiencias que conectan.</p>
-                    <div class="hero__cta">
-                        <a href="#contacto" class="btn btn--primary">Contáctame</a>
-                        <a href="#sobre-mi" class="btn btn--outline">Conoce más</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sobre mí -->
-        <section id="sobre-mi">
-            <div class="section__container">
-                <h2 class="section__title" data-aos="fade-up">Sobre <span class="accent">mí</span></h2>
-                <div class="about__grid">
-                    <div class="about__text" data-aos="fade-right">
-                        <p>Soy Ingeniero en Nanotecnología con un perfil que se mueve entre el desarrollo de software, la inteligencia artificial y la creación de contenido digital.</p>
-                        <p>No me limito a una sola disciplina. He desarrollado apps móviles, producido campañas de video con herramientas de IA, escrito ensayos literarios y construido estrategias de contenido para redes sociales. Lo que une todo es la misma mentalidad: entender el problema, diseñar la solución, ejecutar con criterio.</p>
-                        <p>Actualmente trabajo como freelance desde México, colaborando con clientes en proyectos que van desde aplicaciones Android hasta producción audiovisual.</p>
-                    </div>
-                    <div class="about__image" data-aos="fade-left">
-                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=80" alt="Espacio de trabajo creativo">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-       <section id="desarrollo">
-            <div class="section__container">
-                <h2 class="section__title" data-aos="fade-up">Desarrollo <span class="accent">Web</span></h2>
-                <p class="section__intro" data-aos="fade-up">Herramientas y tecnologías con las que trabajo para construir productos digitales.</p>
-                <div class="skills__grid" data-aos="fade-up">
-                    <div class="skill__card">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
-                        <span>HTML5</span>
-                    </div>
-                    <div class="skill__card">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
-                        <span>CSS3</span>
-                    </div>
-                    <div class="skill__card">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
-                        <span>JavaScript</span>
-                    </div>
-                    <div class="skill__card">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin">
-                        <span>Kotlin</span>
-                    </div>
-                    <div class="skill__card">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Native">
-                        <span>React Native</span>
-                    </div>
-                    <div class="skill__card">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
-                        <span>Git</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-       <section id="ia">
-            <div class="section__container section__container--alt">
-                <h2 class="section__title" data-aos="fade-up">Inteligencia <span class="accent">Artificial</span></h2>
-                <p class="section__intro" data-aos="fade-up">Integro herramientas de IA en flujos de producción reales — desde generación de video hasta asistentes de contenido.</p>
-                <div class="ia__grid" data-aos="fade-up">
-                    <div class="ia__card">
-                        <h3>Producción de video con IA</h3>
-                        <p>Pipelines completos de video usando herramientas de IA. Desde el guion hasta la postproducción.</p>
-                        <div class="ia__tools">
-                            <div class="skill__card">
-                                <img src="https://www.gstatic.com/lamda/images/gemini_favicon_f069958c85030456e93de685481c559f160ea06b.png" alt="Gemini">
-                                <span>Gemini</span>
-                            </div>
-                            <div class="skill__card">
-                                <img src="https://cdn-icons-png.flaticon.com/512/11865/11865326.png" alt="ChatGPT">
-                                <span>ChatGPT</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="ia__card">
-                        <h3>Audio y voz</h3>
-                        <p>Generación de voces, narración y audio con calidad profesional para campañas y contenido.</p>
-                        <div class="ia__tools">
-                            <div class="skill__card">
-                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGtE_uo0Z57bLFES0-9ah23qrbvsAe9bIsedeiV6dTritH0gyzHNFJtMI&s=10" alt="ElevenLabs">
-                                <span>ElevenLabs</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="ia__card">
-                        <h3>Prompt engineering</h3>
-                        <p>Diseño de prompts con convenciones documentadas para resultados consistentes en imagen, video y texto.</p>
-                        <div class="ia__tools">
-                            <div class="skill__card">
-                                <img src="https://www.gstatic.com/lamda/images/gemini_favicon_f069958c85030456e93de685481c559f160ea06b.png" alt="Veo 3">
-                                <span>Veo 3</span>
-                            </div>
-                            <div class="skill__card">
-                                <img src="https://cdn.worldvectorlogo.com/logos/claude-logo.svg" alt="Claude">
-                                <span>Claude</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="ia__card">
-                        <h3>Automatización</h3>
-                        <p>Flujos que combinan múltiples herramientas de IA para producir contenido escalable sin perder calidad.</p>
-                        <div class="ia__tools">
-                            <div class="skill__card">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
-                                <span>GitHub</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Creación de Contenido -->
-        <section id="contenido">
-            <div class="section__container">
-                <h2 class="section__title" data-aos="fade-up">Creación de <span class="accent">Contenido</span></h2>
-                <p class="section__intro" data-aos="fade-up">Proyectos donde la idea se convierte en algo que la gente ve, lee o escucha.</p>
-                <div class="content__grid" data-aos="fade-up">
-                    <a href="https://the-lookouts.com/blog" target="_blank" rel="noopener noreferrer" class="content__card">
-                        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&q=80" alt="The Lookouts Blog">
-                        <div class="content__card-body">
-                            <h3>The Lookouts</h3>
-                            <p>Blog de contenido literario y cultural. Ensayos, análisis y escritura con voz propia.</p>
-                        </div>
-                    </a>
-                    <a href="#" class="content__card">
-                        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&q=80" alt="Producción audiovisual">
-                        <div class="content__card-body">
-                            <h3>Producción audiovisual</h3>
-                            <p>Campañas de video, contenido para redes sociales y narrativa visual con herramientas de IA.</p>
-                        </div>
-                    </a>
-                    <a href="#" class="content__card">
-                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80" alt="Contenido digital">
-                        <div class="content__card-body">
-                            <h3>Contenido digital</h3>
-                            <p>Estrategia y producción de contenido para Instagram, Facebook y YouTube.</p>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Contacto -->
-    <footer id="contacto">
-        <div class="section__container">
-            <h2 class="section__title" data-aos="fade-up">¿Trabajamos <span class="accent">juntos</span>?</h2>
-            <p class="section__intro" data-aos="fade-up">Si tienes un proyecto en mente o simplemente quieres conectar, escríbeme.</p>
-            <div class="contact__links" data-aos="fade-up">
-                <a href="mailto:empiresone@gmail.com" class="btn btn--primary">Enviar email</a>
-                <a href="https://github.com/empiresones" target="_blank" rel="noopener noreferrer" class="btn btn--outline">GitHub</a>
-            </div>
-            <p class="footer__copy">© 2026 Rafael Salinas. Todos los derechos reservados.</p>
-        </div>
-    </footer>
-
-<!-- AOS Init -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-    <script src="js/main.js"></script>
-</body>
-</html>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="#inicio"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Rafael Salinas<small>CUADERNO DIGITAL</small></span></a>
+<button class="menu-toggle" aria-label="Abrir navegación" aria-expanded="false" aria-controls="navigation" hidden>Menú <span aria-hidden="true">≡</span></button>
+<nav id="navigation" aria-label="Principal"><a href="#proyectos">Proyectos</a><a href="#lab">Lab</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto <span aria-hidden="true">↗</span></a></nav>
+<button class="theme-toggle" type="button" aria-label="Activar modo nocturno" aria-pressed="false" hidden><span aria-hidden="true">☾</span><span class="theme-text">Noche</span></button>
+</div></header>
+<main id="main">
+<section id="inicio" class="shell hero">
+<div class="hero-copy"><p class="eyebrow"><span class="ink-dot"></span> NOTAS DE UN CREADOR DIGITAL <span class="edition">/ VOL. 01</span></p>
+<h1>Las ideas se<br> <em>ponen a prueba.</em></h1>
+<p class="lead">Soy Rafael Salinas. Diseño, desarrollo y experimento con productos digitales, desde una primera idea hasta una herramienta que funciona.</p>
+<p class="hero-note handwriting">Siempre hay algo nuevo que construir. <span aria-hidden="true">✳</span></p>
+<div class="actions"><a class="button primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↘</span></a><a class="button secondary" href="#lab">Visitar el laboratorio <span aria-hidden="true">↗</span></a></div>
+</div>
+<figure class="hero-art"><div class="tape" aria-hidden="true"></div><img src="assets/workbench.svg" alt="Ilustración vectorial de un espacio de trabajo: ventana al atardecer, computadora, cuaderno de bocetos y taza." width="640" height="490"><figcaption><span>FIG. 01 — EL ESPACIO DE TRABAJO</span><span class="handwriting">ideas en progreso ↗</span></figcaption></figure>
+</section>
+<section class="shell disciplines" aria-label="Áreas de interés">
+<article><span class="discipline-icon blue" aria-hidden="true">&lt;/&gt;</span><div><h2>Desarrollo</h2><p>Software, web y sistemas.</p></div></article>
+<article><span class="discipline-icon purple" aria-hidden="true">◇</span><div><h2>UI / UX</h2><p>Interfaces y experiencia.</p></div></article>
+<article><span class="discipline-icon warm" aria-hidden="true">✳</span><div><h2>IA aplicada</h2><p>Modelos, asistentes y flujos.</p></div></article>
+<article><span class="discipline-icon blue" aria-hidden="true">⊞</span><div><h2>Producto</h2><p>Ideas, prototipos e iteración.</p></div></article>
+</section>
+<section id="proyectos" class="shell section">
+<div class="section-heading"><div><p class="eyebrow"><span class="index">01 /</span> ARCHIVO DE TRABAJO</p><h2>Proyectos <em>seleccionados.</em></h2></div><p class="handwriting margin-note">Una idea, un problema,<br> una manera de resolverlo. ↴</p></div>
+<p class="section-intro">Una selección de productos y herramientas en distintas etapas de desarrollo. Cada ficha cuenta qué se busca resolver.</p>
+<div class="project-grid">
+<article class="project"><div class="project-visual arcadia" aria-hidden="true"><div class="visual-label">CONCEPTO / 01</div><div class="diagram-window"><div class="window-top">● ● ● <span>arcadia</span></div><div class="arc-orbit"><b>A</b><i></i><i></i></div><div class="mini-row"><span>Explorar</span><span>Aprender</span><span>Crear</span></div></div></div><div class="project-body"><div class="project-title"><h3>Arcadia</h3><span class="status progress">En desarrollo</span></div><p>Ecosistema educativo de herramientas y asistentes especializados con inteligencia artificial.</p><div class="tags"><span>Producto</span><span>IA aplicada</span><span>UI/UX</span></div><details><summary>Leer ficha del proyecto</summary><div class="case"><h4>El reto</h4><p>Reunir recursos educativos en un entorno que vaya más allá de un chat generalista.</p><h4>El enfoque</h4><p>Explorar asistentes por área, herramientas educativas e interfaces que conecten distintos flujos de aprendizaje.</p><h4>Estado</h4><p>Producto en evolución; funcionalidades y modelo de acceso sujetos a cambios.</p></div></details></div></article>
+<article class="project"><div class="project-visual clinic" aria-hidden="true"><div class="visual-label">CONCEPTO / 02</div><div class="diagram-window clinic-window"><div class="window-top">● ● ● <span>gestión</span></div><div class="clinic-ui"><div class="clinic-side"><b>+</b><i></i><i></i><i></i></div><div class="clinic-main"><div class="clinic-stats"><i></i><i></i><i></i></div><div class="clinic-lines"><i></i><i></i><i></i><i></i></div></div></div></div></div><div class="project-body"><div class="project-title"><h3>Sistema clínico</h3><span class="status active">En uso</span></div><p>Software de gestión de información y procesos para una clínica de catéteres.</p><div class="tags"><span>Web app</span><span>Software</span><span>Gestión</span></div><details><summary>Leer ficha del proyecto</summary><div class="case"><h4>El reto</h4><p>Organizar información y apoyar procesos de trabajo en un entorno clínico.</p><h4>El enfoque</h4><p>Desarrollar una herramienta especializada en las necesidades del equipo.</p><h4>Privacidad</h4><p>Proyecto de terceros. Se presenta sin datos de pacientes, capturas internas ni detalles confidenciales.</p></div></details></div></article>
+<article class="project"><div class="project-visual lookouts" aria-hidden="true"><div class="visual-label">CONCEPTO / 03</div><div class="diagram-window editorial-window"><div class="window-top">● ● ● <span>the lookouts</span></div><div class="editorial-ui"><b>The Lookouts</b><div class="landscape"></div><i></i><i></i></div></div></div><div class="project-body"><div class="project-title"><h3>The Lookouts</h3><span class="status">Editorial</span></div><p>Espacio digital para explorar literatura, cultura y escritura a través de la web.</p><div class="tags"><span>Web</span><span>Diseño</span><span>Editorial</span></div><details><summary>Leer ficha del proyecto</summary><div class="case"><h4>El reto</h4><p>Dar un lugar propio a las ideas y textos de un proyecto editorial.</p><h4>El enfoque</h4><p>Combinar una experiencia de lectura con una identidad digital reconocible.</p><a class="text-link" href="https://the-lookouts.com/blog" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a></div></details></div></article>
+</div><p class="fine-print">Las ilustraciones de las fichas son conceptuales; no son capturas reales de los productos.</p>
+</section>
+<section id="lab" class="lab-wrap"><div class="shell lab">
+<div class="lab-copy"><p class="eyebrow"><span class="index">02 /</span> PÁGINAS ABIERTAS</p><h2>Laboratorio<br><em>digital.</em></h2><p>Un espacio para probar ideas, explorar interfaces y aprender construyendo. No todo tiene que convertirse en un producto.</p><p class="handwriting">Prueba algo aquí mismo. →</p></div>
+<div class="experiment"><div class="experiment-header"><span>EXPERIMENTO 001 / COLOR</span><span aria-hidden="true">✳</span></div><h3>Mezclador de ideas</h3><p>Un pequeño estudio de color: cambia el equilibrio entre azul, violeta y calidez.</p><div id="color-preview" class="color-preview" aria-hidden="true"><div class="color-shape"></div><div class="color-orbit"></div><span>FORM / COLOR</span></div><label for="mix">Equilibrio cromático <output id="mix-value" for="mix">50%</output></label><input type="range" id="mix" min="0" max="100" value="50"><div class="range-labels"><span>Azul</span><span>Violeta cálido</span></div><button type="button" class="reset" id="reset-mix">Reiniciar ↺</button><noscript>Activa JavaScript para interactuar con el experimento.</noscript></div>
+</div></section>
+<section id="sobre-mi" class="shell section about"><div><p class="eyebrow"><span class="index">03 /</span> NOTA DEL AUTOR</p><h2>Un poco <em>sobre mí.</em></h2><p class="lead">Ingeniero en Nanotecnología, con interés por el desarrollo de software, el diseño de interfaces y las posibilidades de la inteligencia artificial.</p><p>Me interesa entender cómo funcionan las cosas y encontrar maneras de mejorarlas. Disfruto combinar disciplinas, pasar de una pregunta a un prototipo y aprender durante el proceso.</p><p>Este cuaderno reúne algunos de mis proyectos y experimentos. Es una forma de documentar lo que construyo y las ideas que aún quiero explorar.</p></div><aside class="note-card"><div class="tape"></div><p class="eyebrow">NOTA AL MARGEN / 001</p><p class="handwriting">Preguntar.<br>Diseñar.<br>Construir.<br><span>Volver a intentar.</span></p><svg viewBox="0 0 110 60" width="110" aria-hidden="true"><path d="M5 40 Q35 2 65 27 T105 13 M88 11 L105 13 L100 30" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></aside></section>
+</main>
+<footer id="contacto"><div class="shell footer-inner"><div><p class="eyebrow"><span class="index">04 /</span> SIGUIENTE PÁGINA</p><h2>¿Construimos <em>algo?</em></h2><p>Para proyectos, colaboraciones o simplemente intercambiar ideas.</p><div class="actions"><a class="button primary" href="mailto:empiresone@gmail.com">Escríbeme ↗</a><a class="button secondary" href="https://github.com/empiresones" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="footer-mark" aria-hidden="true">✳</div></div><div class="shell footer-bottom"><span>© Rafael Salinas · 2026</span><span>Hecho para seguir explorando.</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+</body></html>
